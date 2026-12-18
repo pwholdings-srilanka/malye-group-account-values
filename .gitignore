@@ -1,0 +1,80 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and build output. No leading slash, so these match at any
+# depth (covers both frontend/ and backend/ without repeating the rule
+# per directory).
+node_modules
+dist
+dist-ssr
+build
+*.local
+
+# TypeScript incremental build-info caches (e.g. the frontend's
+# node_modules/.tmp/*.tsbuildinfo — already covered by `node_modules`
+# above, but kept explicit in case one is ever written outside it).
+*.tsbuildinfo
+
+# Other local build/tooling caches
+.cache
+.eslintcache
+
+# Environment variables — never commit local OAuth configuration or
+# secrets (Zoho Client Secret, Access/Refresh Tokens, SESSION_SECRET).
+# Matches at any depth, so backend/.env and any future frontend .env file
+# are both covered by this one rule. .env.example is always the tracked
+# exception, since it never contains a real value.
+.env
+.env.*
+!.env.example
+
+# Automated test *output*, never test *source*. Nothing here matches
+# *.test.ts(x), *.spec.ts(x), __tests__/, fixtures, or vitest.config.ts —
+# those stay tracked.
+coverage
+.nyc_output
+test-results
+playwright-report
+junit.xml
+*.lcov
+
+# Ad hoc local testing artifacts (manual exports/screenshots taken while
+# testing by hand, never the application's own Excel/PDF export code or a
+# committed test fixture). Deliberately specific — not a blanket
+# *.xlsx/*.pdf/*.png rule, which would risk excluding a real asset or
+# fixture.
+tmp/
+temp/
+scratch/
+*.local.xlsx
+*.local.pdf
+*.local.png
+*.local.jpg
+*.local.jpeg
+screenshot-*.png
+screenshot-*.jpg
+
+# Local API-testing artifacts that commonly embed credentials or tokens
+*.postman_environment.json
+.insomnia/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
